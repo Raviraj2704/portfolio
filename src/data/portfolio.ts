@@ -88,7 +88,7 @@ export const portfolio = {
         "/images/rag-agent-3.png",
         "/images/rag-agent-4.png",  
       ],
-      liveUrl: "https://YOUR_RAG_AGENT_LIVE_URL.streamlit.app", // <-- paste live URL or set to "" if local
+      liveUrl: "https://frontend-psi-navy-67.vercel.app/",   // <-- paste live URL or set to "" if local
       videoUrl: "https://res.cloudinary.com/aggnoisu/video/upload/v1796970133/Video_Project_4.mp4", // <-- optional Cloudinary video URL
       githubUrl: "https://github.com/Raviraj2704/rag-document-agent",
     },
@@ -120,7 +120,7 @@ export const portfolio = {
         "/images/invoice-agent-5.png",   
         "/images/invoice-agent-6.png",
       ],
-      liveUrl: "", // leave "" if local-only
+      liveUrl: "https://invoice-reconciliation-agent-m2lt.onrender.com", // leave "" if local-only
       videoUrl: "", // <-- optional Cloudinary .mp4 URL
       githubUrl: "https://github.com/Raviraj2704/invoice-reconciliation-agent",
     },
