@@ -278,7 +278,7 @@ export default function App() {
                     <div className="mt-4 rounded-xl border border-indigo-500/25 bg-indigo-500/10 p-3 text-xs leading-relaxed text-indigo-200">
                       <span className="mb-1 inline-flex items-center gap-1 font-semibold tracking-wide text-indigo-300 uppercase">
                         <Sparkles className="size-3.5" />
-                        Reference & Initiative
+                        PROBLEM & PURPOSE
                       </span>
                       <p>{project.initiative}</p>
                     </div>

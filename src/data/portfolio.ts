@@ -31,17 +31,16 @@ export const portfolio = {
 
   projects: [
     {
-      id: "event-ai",
-      title: "Event AI — Full-Stack Event Management Platform",
+      title: "AI Conference & Networking Platform",
       pitch:
-        "End-to-end conference & event platform with AI scheduling and attendee networking.",
+        "AI-powered conference platform that eliminates session clashes and simplifies attendee networking.",
       initiative:
-        "Inspired by real-world annual conference apps like SHRM, I architected and built this full-stack event platform independently from scratch to handle end-to-end attendee and admin workflows.",
+        "At large multi-track conferences and tech summits, attendees struggle with overlapping schedules and finding relevant talks or peers. I built this platform from scratch to resolve schedule conflicts automatically and give organizers a single hub for agendas, speakers, and attendee discovery.",
       whatItDoes:
-        "Provides role-based access control (RBAC) for admins and attendees, automated clash-free AI schedule generation based on user interests, session summaries, and smart attendee networking.",
+        "Generates personalized clash-free schedules based on attendee interests, delivers AI session summaries, enables targeted peer networking, and provides secure role-based access control (RBAC) for organizers.",
       howItsBuilt:
         "FastAPI + SQLAlchemy + PostgreSQL backend deployed on Render (Singapore region, cutting query latency from 0.6s to 0.3s) paired with a React + Vite frontend on Vercel, complete with email verification, rate limiting, and error tracking.",
-      techStack: [
+      techStack: [  
         "FastAPI",
         "SQLAlchemy",
         "PostgreSQL",
@@ -63,14 +62,13 @@ export const portfolio = {
       githubUrl: "https://github.com/Raviraj2704/event-ai",
     },
     {
-      id: "rag-document-agent",
-      title: "RAG Document Agent — Multi-Format Enterprise Q&A System",
+      title: "RAG Document Agent — Multi-Format Q&A Assistant",
       pitch:
-        "Private multi-document Q&A assistant returning grounded answers with exact citations.",
+        "Verified document research assistant that eliminates manual searching and AI hallucinations.",
       initiative:
-        "Built to solve the challenge of querying private company documents accurately without exposing raw files to generic public chatbots.",
+        "Teams waste hours digging through long PDFs, reports, and spreadsheets, while standard AI chatbots often hallucinate answers without proof. I built this agent so users can query multi-format documents and verify every answer with exact source citations.",
       whatItDoes:
-        "Lets users upload PDF, DOCX, TXT, XLSX, and CSV files and ask natural-language questions, returning grounded answers with exact source citations.",
+        "Ingests PDF, DOCX, TXT, XLSX, and CSV files into a searchable workspace, retrieves only grounded passages using semantic vector search, and returns cited answers users can audit in one click.",
       howItsBuilt:
         "Python and Streamlit app powered by LangChain text splitters, HuggingFace all-MiniLM-L6-v2 embeddings, FAISS vector indexing, and Groq API for fast inference.",
       techStack: [
@@ -93,14 +91,13 @@ export const portfolio = {
       githubUrl: "https://github.com/Raviraj2704/rag-document-agent",
     },
     {
-      id: "invoice-agent",
       title: "Invoice Reconciliation Agent — 3-Way Matching & HITL System",
       pitch:
-        "AI agent that verifies supplier invoices against POs and delivery receipts with deterministic Python rules and a human review queue.",
+        "Automated 3-way invoice verification agent that catches over-billing and blocks AI fraud.",
       initiative:
-        "Built to automate repetitive finance operations safely—the LLM only extracts PDF text into Pydantic-validated JSON, while deterministic Python rules handle all math and approval decisions to block hallucinations and prompt injection.",
+        "Finance teams lose hours manually matching supplier invoices against purchase orders and delivery receipts—leading to missed duplicates and overcharges, while pure-LLM tools risk math hallucinations and prompt-injection attacks. I built this agent to automate invoice auditing safely so humans only review genuinely flagged exceptions.",
       whatItDoes:
-        "Extracts invoice PDFs, checks for duplicates, missing POs, price variances, over-billing, and high-value thresholds, then auto-approves, auto-rejects, or routes exceptions to a FastAPI review queue with drafted vendor emails. Scored 30/30 on normal invoices and 6/6 against prompt-injection attacks.",
+        "Extracts invoice PDFs into Pydantic-validated JSON (3x retries), runs deterministic Python rules to flag duplicates, missing POs, price variances, over-billing, and high-value bills, and routes exceptions to a FastAPI review queue with drafted vendor emails (30/30 normal accuracy, 6/6 prompt-injection defense, 41 pytest tests).",
       howItsBuilt:
         "Python, LangGraph, Groq (gpt-oss-20b/120b), Pydantic (with 3x extraction retries), SQLite audit logs, FastAPI review UI, Docker, and 41 automated pytest tests in GitHub Actions CI.",
       techStack: [
